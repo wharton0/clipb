@@ -1,4 +1,9 @@
+
+//clipboard for daily use, with a simple GUI
+// This is a simple clipboard manager that allows you to store and retrieve key-value pairs.
 // iced 0.13.1-compatible version of the clipboard helper
+// author: Wharton
+
 use iced::widget::{button, column, container, row, scrollable, text, text_input, text_editor, Space};
 use iced::{Element, Length, Task, Alignment}; // 确保导入 Alignment
 
