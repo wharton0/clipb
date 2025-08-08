@@ -1,0 +1,11 @@
+C:\mycodes\rust\clipb\target\debug\deps\libiced_glyphon-8460f446e43348cf.rmeta: C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\lib.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\cache.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\error.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\text_atlas.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\text_render.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\viewport.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\shader.wgsl
+
+C:\mycodes\rust\clipb\target\debug\deps\iced_glyphon-8460f446e43348cf.d: C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\lib.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\cache.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\error.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\text_atlas.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\text_render.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\viewport.rs C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\shader.wgsl
+
+C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\lib.rs:
+C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\cache.rs:
+C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\error.rs:
+C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\text_atlas.rs:
+C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\text_render.rs:
+C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\viewport.rs:
+C:\Users\whdqq\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\iced_glyphon-0.6.0\src\shader.wgsl:
